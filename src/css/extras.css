@@ -156,19 +156,20 @@
   border-radius: 999px;
   font-size: 0.78rem;
   font-weight: 700;
-  background: rgba(239, 68, 68, 0.2);
-  color: #fecaca;
-  border: 1px solid rgba(248, 113, 113, 0.45);
+  background: #fee2e2;
+  color: #991b1b;
+  border: 1px solid rgba(185, 28, 28, 0.35);
 }
 .live-badge.is-pre {
-  background: rgba(251, 191, 36, 0.2);
-  color: #fde68a;
-  border-color: rgba(251, 191, 36, 0.45);
+  background: #fffdf9;
+  color: #7c4b0e;
+  border-color: rgba(184, 122, 30, 0.45);
+  box-shadow: 0 2px 8px rgba(124, 75, 14, 0.08);
 }
 .live-badge.is-end {
-  background: rgba(148, 163, 184, 0.2);
-  color: #e2e8f0;
-  border-color: rgba(148, 163, 184, 0.4);
+  background: #f5efe3;
+  color: #4a3e32;
+  border-color: rgba(124, 75, 14, 0.28);
 }
 .live-pulse-dot {
   width: 8px;

@@ -124,10 +124,14 @@ body {
 }
 
 .brand-emblem {
-  background: linear-gradient(135deg, #fffdf9, #f5e6cc);
-  border-color: rgba(184, 122, 30, 0.35);
-  color: #9b6216;
-  box-shadow: 0 6px 18px rgba(184, 122, 30, 0.15);
+  background: linear-gradient(135deg, #b87a1e 0%, #8f5b10 100%);
+  border-color: rgba(124, 75, 14, 0.45);
+  color: #ffffff;
+  box-shadow: 0 6px 18px rgba(143, 91, 16, 0.25);
+}
+.brand-emblem svg {
+  color: #ffffff;
+  stroke: #ffffff;
 }
 
 .brand-name span {

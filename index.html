@@ -16,6 +16,7 @@
   <link rel="stylesheet" href="./src/css/styles.css" />
   <link rel="stylesheet" href="./src/css/cream-theme.css" />
   <link rel="stylesheet" href="./src/css/extras.css" />
+  <link rel="stylesheet" href="./src/css/chatbot.css" />
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -280,8 +281,8 @@
             <h3 style="margin:14px 0 6px;font-size:1.5rem;" id="liveNowTitle">--</h3>
             <p id="liveNowDesc" style="margin:0;"></p>
             <div class="live-progress-bar" aria-hidden="true"><i id="liveProgress"></i></div>
-            <small id="liveProgressText" style="color:#93c5fd;"></small>
-            <h4 style="margin:18px 0 6px;font-size:0.95rem;color:#ffffff;">Coming up</h4>
+            <small id="liveProgressText" style="color:#4a2c06;font-weight:600;"></small>
+            <h4 style="margin:18px 0 6px;font-size:0.95rem;color:#0f0b08;font-weight:700;">Coming up</h4>
             <ul class="live-upcoming-list" id="liveUpcoming"></ul>
             <div class="live-preview-box">
               <label style="display:flex;gap:8px;align-items:center;margin:0;cursor:pointer;">
@@ -531,7 +532,7 @@
             <h3 style="font-size:1.25rem;margin-bottom:0.6rem;">Pick Your T-Shirt Size</h3>
             <p style="margin-bottom:1rem;">Unisex green jersey-material T-shirt with the college &amp; festival emblem, collected at check-in.</p>
             <div class="sizes-row" id="shirtSizes"></div>
-            <p id="shirtSizeNote" style="font-weight:600;color:#93c5fd;"></p>
+            <p id="shirtSizeNote" style="font-weight:600;color:#4a2c06;"></p>
           </div>
           <div class="glass-card reveal reveal-delay-1" style="padding:1.8rem;">
             <h3 style="font-size:1.25rem;margin-bottom:0.8rem;">Hackathon Food Menu</h3>
@@ -792,5 +793,6 @@
 
   <script type="module" src="./src/js/main.js"></script>
   <script type="module" src="./src/js/extras.js"></script>
+  <script type="module" src="./src/js/chatbot.js"></script>
 </body>
 </html>
