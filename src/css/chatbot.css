@@ -58,9 +58,9 @@
 }
 
 .yugma-ch {
-  background: linear-gradient(135deg, #f8ebd5 0%, #efdab7 100%);
-  color: #140f0a;
-  border-bottom: 1px solid rgba(184, 122, 30, 0.26);
+  background: linear-gradient(135deg, #edd3a7 0%, #dfba7f 100%);
+  color: #0f0b08;
+  border-bottom: 1px solid rgba(143, 91, 16, 0.35);
   padding: 13px 16px;
   display: flex;
   justify-content: space-between;
@@ -128,9 +128,9 @@
 }
 
 .yugma-bb.bot {
-  background: linear-gradient(145deg, #f8ebd5 0%, #efdab7 100%);
-  border: 1px solid rgba(184, 122, 30, 0.28);
-  color: #140f0a;
+  background: linear-gradient(145deg, #edd3a7 0%, #dfba7f 100%);
+  border: 1px solid rgba(143, 91, 16, 0.34);
+  color: #0f0b08;
   align-self: flex-start;
   border-bottom-left-radius: 4px;
 }

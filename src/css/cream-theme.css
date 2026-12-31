@@ -320,10 +320,10 @@ body {
 }
 
 .hero__beacon {
-  background: linear-gradient(145deg, #f8ebd5 0%, #efdab7 100%);
-  border-color: rgba(184, 122, 30, 0.34);
-  color: #1c1712;
-  box-shadow: 0 22px 54px -18px rgba(124, 75, 14, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  background: linear-gradient(145deg, #edd3a7 0%, #dfba7f 100%);
+  border-color: rgba(143, 91, 16, 0.45);
+  color: #0f0b08;
+  box-shadow: 0 22px 54px -18px rgba(124, 75, 14, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.55);
   animation: beaconFloat 6s ease-in-out infinite;
 }
 .hero__beacon-top,
@@ -346,18 +346,18 @@ body {
   font-weight: 600;
 }
 
-/* Hero 4-Column Metrics Ribbon (Soft Champagne with Deep Dark Text) */
+/* Hero 4-Column Metrics Ribbon (Rich Champagne with Deep Dark Text) */
 .hero__metrics {
-  background: rgba(184, 122, 30, 0.24);
-  border: 1px solid rgba(184, 122, 30, 0.36);
-  box-shadow: 0 18px 44px -16px rgba(124, 75, 14, 0.2);
+  background: rgba(143, 91, 16, 0.3);
+  border: 1px solid rgba(143, 91, 16, 0.45);
+  box-shadow: 0 18px 44px -16px rgba(124, 75, 14, 0.28);
 }
 .metric-cell {
-  background: linear-gradient(145deg, #f8ebd5 0%, #efdab7 100%);
+  background: linear-gradient(145deg, #edd3a7 0%, #dfba7f 100%);
   color: #0f0b08;
 }
 .metric-cell:hover {
-  background: linear-gradient(145deg, #fcf2e1 0%, #f3e0c2 100%);
+  background: linear-gradient(145deg, #e2bf85 0%, #cfa15d 100%);
 }
 .metric-cell__val {
   background: linear-gradient(120deg, #140f0a 0%, #5c3708 60%, #140f0a 100%);
@@ -397,7 +397,7 @@ body {
   background: #b87a1e;
 }
 
-/* Soft Champagne Cards with Crisp Warm Espresso Typography on Cream Canvas */
+/* Rich Champagne Cards with Crisp Deep Dark Typography on Cream Canvas */
 .glass-card,
 .metric-card,
 .faq-item,
@@ -406,10 +406,10 @@ body {
 .hack-stat,
 .prize-callout,
 .prize-tier {
-  background: linear-gradient(145deg, #f8ebd5 0%, #efdab7 100%);
-  border-color: rgba(184, 122, 30, 0.32);
-  color: #1c1712;
-  box-shadow: 0 18px 42px -18px rgba(124, 75, 14, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  background: linear-gradient(145deg, #edd3a7 0%, #dfba7f 100%);
+  border-color: rgba(143, 91, 16, 0.42);
+  color: #0f0b08;
+  box-shadow: 0 18px 42px -18px rgba(124, 75, 14, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.52);
   transition:
     transform 420ms var(--ease-spring),
     box-shadow 360ms var(--ease-out),
@@ -420,7 +420,7 @@ body {
 .glass-card::before {
   background: radial-gradient(
     420px circle at var(--mx, 50%) var(--my, 50%),
-    rgba(255, 255, 255, 0.45),
+    rgba(124, 75, 14, 0.14),
     transparent 62%
   );
 }
@@ -431,9 +431,9 @@ body {
 .hack-stat:hover,
 .prize-tier:hover,
 .about-host-card:hover {
-  background: linear-gradient(145deg, #fcf2e1 0%, #f3e0c2 100%);
-  border-color: rgba(184, 122, 30, 0.56);
-  box-shadow: 0 24px 50px -16px rgba(124, 75, 14, 0.28), 0 0 0 1px rgba(184, 122, 30, 0.22);
+  background: linear-gradient(145deg, #e2bf85 0%, #cfa15d 100%);
+  border-color: rgba(124, 75, 14, 0.68);
+  box-shadow: 0 24px 52px -16px rgba(124, 75, 14, 0.36), 0 0 0 1px rgba(143, 91, 16, 0.28);
   transform: translateY(-6px);
 }
 
@@ -593,9 +593,9 @@ body {
 .prize-callout,
 .hackathon-feature,
 .prize-tier {
-  background: linear-gradient(145deg, #f8ebd5 0%, #efdab7 100%);
-  border-color: rgba(184, 122, 30, 0.32);
-  color: #1c1712;
+  background: linear-gradient(145deg, #edd3a7 0%, #dfba7f 100%);
+  border-color: rgba(143, 91, 16, 0.42);
+  color: #0f0b08;
 }
 
 /* Team Filters & Cards */
@@ -624,15 +624,15 @@ body {
 
 /* FAQ */
 .faq-trigger {
-  color: #1c1712;
+  color: #0f0b08;
 }
 .faq-icon {
-  background: rgba(255, 255, 255, 0.78);
-  color: #7c4b0e;
+  background: rgba(255, 255, 255, 0.8);
+  color: #5c3708;
 }
 .faq-item.is-open {
-  border-color: rgba(184, 122, 30, 0.56);
-  background: linear-gradient(145deg, #fcf2e1 0%, #f3e0c2 100%);
+  border-color: rgba(124, 75, 14, 0.65);
+  background: linear-gradient(145deg, #e2bf85 0%, #cfa15d 100%);
 }
 
 /* Footer */

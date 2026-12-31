@@ -89,10 +89,15 @@
   min-width: 74px;
   padding: 10px 12px;
   border-radius: 14px;
-  background: linear-gradient(145deg, #f8ebd5 0%, #efdab7 100%);
-  border: 1px solid rgba(184, 122, 30, 0.34);
+  background: linear-gradient(145deg, #edd3a7 0%, #dfba7f 100%);
+  border: 1px solid rgba(143, 91, 16, 0.44);
   text-align: center;
-  box-shadow: 0 12px 26px -12px rgba(124, 75, 14, 0.22);
+  box-shadow: 0 12px 26px -12px rgba(124, 75, 14, 0.28);
+  transition: transform 220ms ease, background 220ms ease;
+}
+.cd-box:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(145deg, #e2bf85 0%, #cfa15d 100%);
 }
 
 .cd-box b {
